@@ -1,7 +1,12 @@
 # Casualties Wrapped — Чёрный ящик
 Версия **0.4.0** · Интерфейс и документация на русском. Английской локализации пока нет.
 
-**[Скачать готовый мод 0.4.0 (ZIP)](https://github.com/MiRinnDa/CasualtiesWrapped/raw/cae3dda87511a41fbabb3285cab98650bc593ab1/CasualtiesWrapped-0.4.0-ru.zip)**
+## Скачать
+
+- **[Быстрая установка (Windows, EXE)](https://github.com/MiRinnDa/CasualtiesWrapped/raw/19b0b8d594379ca0e7446fe3b09b31f828530456/CasualtiesWrapped-Setup-0.4.0.exe)** — 133 КиБ. Установщик находит игру в Steam, предлагает загрузить недостающие зависимости и проверяет их хэши; старую известную версию мода сохраняет отдельно. Не нужны права администратора. Windows 10/11 x64, системный .NET Framework 4.7.2+. [ZIP с установщиком и инструкцией](https://github.com/MiRinnDa/CasualtiesWrapped/raw/19b0b8d594379ca0e7446fe3b09b31f828530456/CasualtiesWrapped-Setup-0.4.0-portable.zip) · [Исходники установщика и тесты](https://github.com/MiRinnDa/CasualtiesWrapped/raw/19b0b8d594379ca0e7446fe3b09b31f828530456/CasualtiesWrapped-Setup-0.4.0-source.zip).
+- **[ZIP — ручная установка мода 0.4.0](https://github.com/MiRinnDa/CasualtiesWrapped/raw/cae3dda87511a41fbabb3285cab98650bc593ab1/CasualtiesWrapped-0.4.0-ru.zip)** — привычный архив DLL, инструкция ниже.
+
+**Быстрая установка пока тестовая:** 37 проверок движка успешно пройдены в Windows на изолированной искусственной установке; окно EXE отрисовано. Полный сценарий клика в видимом окне и установка в реальную игру ещё не проверены. Установщик не подписан цифровой подписью. Для мод-профилей Together/r2modman/Thunderstore используйте ручную установку в активный профиль. SHA-256 EXE: `e7704b0c9f9f05dcce4ed87c328999f4b8f158faf9641d2bda99bdc88f1f09a2`.
 
 После смерти рядом со штатным отчётом появляется вторая стопка бумаги. Справа остаётся оригинал. Слева — пять листов: **Сводка / Питание / Травмы / Вскрытые контейнеры / Последние слова**. Игра предоставляет бумагу и пиксельный шрифт на лету; в архиве мода нет её ресурсов.
 
